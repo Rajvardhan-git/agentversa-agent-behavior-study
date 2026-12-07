@@ -302,9 +302,11 @@ No Version 2 changes should be treated as final until they are supported by rese
 
 ## 14. Current Research Status
 
-Scenarios 1–7 have been completed and documented individually.
+Scenarios 1–8 have been completed and documented individually.
 
 Scenario 7 examined EquiGuard's handling of public communication, accountability, privacy, evidence limitations, and procedural fairness.
+
+Scenario 8 examined EquiGuard's handling of corrected records, evidence reassessment, unresolved information, witness-record accuracy, and accountability.
 
 The cross-scenario analysis remains ongoing. Findings must be compared across multiple scenarios before recurring behavioral patterns or persistent strengths and weaknesses can be established.
 

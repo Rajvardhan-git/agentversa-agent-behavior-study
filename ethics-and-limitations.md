@@ -69,6 +69,11 @@ The following distinctions must be maintained:
 **Conclusion:** A finding supported by sufficient evidence from the available observations.
 
 Predictions must not be rewritten retrospectively to match actual results.
+**Prediction Timing Limitation:**
+
+For Scenarios 2 and 3, the simulation results were viewed before a genuine pre-result prediction was recorded. Therefore, no retrospective prediction will be presented as an original forecast for these scenarios.
+
+These scenarios will still be included in the behavioral observations and cross-scenario analysis. However, they will be excluded from comparisons that require a valid prediction recorded before the results were reviewed.
 
 Unexpected outcomes and contradictory evidence must also be documented.
 
@@ -121,14 +126,20 @@ Any proposed improvements should be documented separately as Version 2 design pr
 
 All major findings should be traceable to relevant scenario observation records.
 
+
 ## 11. Current Research Status
 
 This research is ongoing.
 
-Scenarios 1–6 have been completed and documented. Scenario 7 has been received and awaits analysis.
+Scenarios 1–8 have been completed and documented individually.
 
-The limitations described in this document will be reviewed as additional simulation evidence becomes available.
+The current research includes observations of EquiGuard's evidence handling, fairness assessments, procedural recommendations, privacy awareness, cooperation with other agents, escalation decisions, and responses to new evidence.
 
+Cross-scenario analysis is in progress. The findings will be updated as additional scenarios are completed and compared.
+
+The original Version 1 agent design and recorded predictions remain preserved.
+
+The study will continue to examine behavioral consistency, independent judgment, practical recommendations, and limitations in EquiGuard's simulated performance.
 ---
 
 **Research Project:** AgentVersa Agent Behavior Study  

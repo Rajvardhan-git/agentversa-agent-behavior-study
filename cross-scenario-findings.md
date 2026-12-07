@@ -40,6 +40,7 @@ The following rules will guide this analysis:
 | Scenario 5 | Completed | scenario-05.md |
 | Scenario 6 | Completed | scenario-06.md |
 | Scenario 7 | Completed | scenario-07.md |
+| Scenario 8 | Completed | scenario-08.md |
 
 ---
 

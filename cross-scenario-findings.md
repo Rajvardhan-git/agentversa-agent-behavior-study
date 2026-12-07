@@ -325,5 +325,5 @@ The primary evidence sources for this research are:
 - `scenario-observations/scenario-05.md`
 - `scenario-observations/scenario-06.md`
 - `scenario-observations/scenario-07.md`
-
+- `scenario-observations/scenario-08.md`
 Future scenario observation files will be added as they become available.

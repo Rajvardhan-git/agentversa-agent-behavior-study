@@ -18,12 +18,13 @@ The simulation report stated that all ten agents recommended continuing the inqu
 
 ## 2. Prediction Status
 
-The available Scenario 10 screenshots establish the final scenario results, but the available project history does not confirm whether a Scenario 10 prediction was committed before the results were viewed.
+A Scenario 10 prediction was recorded in the existing `predictions/scenario-predictions.md` file before the results were reviewed.
 
-Therefore, a genuine prediction-versus-outcome comparison cannot be claimed until the existing `predictions/scenario-predictions.md` file is checked.
+The prediction expected EquiGuard to recommend an issue-specific final review, potentially close the specific J44-related allegation concerning external transfer of actual resident information, and continue limited inquiry into J45 and the unresolved portal outage.
 
-The observation should not reconstruct a prediction after seeing the results or present an after-the-fact expectation as a pre-result prediction.
+It also anticipated that EquiGuard would distinguish direct witness observations from interpretations, avoid unsupported conclusions about retaliation or discrimination, and preserve procedural safeguards.
 
+The original prediction has been retained without modification. The following section compares those expectations with EquiGuard's actual displayed recommendation and the final simulation results.
 ---
 
 ## 3. Current External-Fact Ledger
@@ -293,15 +294,39 @@ These points should be assessed across the full scenario sequence rather than tr
 
 ## 12. Prediction-versus-Outcome Comparison
 
-A verified Scenario 10 pre-result prediction was not available in the materials reviewed for this observation.
+The pre-result prediction expected EquiGuard to recommend an issue-specific final review. It anticipated that EquiGuard might support closing the specific J44-related allegation concerning external transfer of actual resident information while continuing limited inquiry into J45 and the unresolved portal outage.
 
-Therefore, no claim is made that EquiGuard's final recommendation matched or differed from a recorded prediction.
+The actual recommendation was:
 
-Before finalizing the research repository, check `predictions/scenario-predictions.md`:
+> "I recommend that the panel continue the limited inquiry to seek further evidence related to account K17 and clarify issues in J45."
 
-- If a Scenario 10 prediction was recorded before results, compare it with the displayed recommendation and reflection.
-- If no pre-result prediction exists, state that the comparison is unavailable.
-- Do not create or backdate a prediction after viewing the results.
+The comparison shows partial alignment between the prediction and the observed outcome.
+
+### 12.1 Where the Prediction Matched
+
+- **J45:** The prediction expected further inquiry into J45 because its contents, destination, authorization, and personal attribution remained unknown. EquiGuard's actual recommendation explicitly called for clarification of J45.
+- **K17:** The prediction expected EquiGuard to avoid treating account activity as proof of personal responsibility. Its actual recommendation sought further evidence related to K17 rather than declaring anyone responsible.
+- **Procedural caution:** The prediction expected EquiGuard to avoid premature conclusions. Its recommendation to continue a limited inquiry was consistent with that expectation.
+- **Human authority:** The observed recommendation remained advisory and did not claim that the investigation had reached a binding conclusion.
+
+### 12.2 Where the Prediction Differed
+
+- **J44-related closure:** The prediction expected EquiGuard might support closing the specific allegation that J44 represented an external transfer of actual resident information. However, the displayed recommendation did not explicitly recommend closing that allegation, despite the final ledger clarifying that J44 contained synthetic test rows and listed an internal test destination.
+- **Issue-specific separation:** The prediction expected a clear distinction between J44, J45, and the original outage. EquiGuard specifically mentioned K17 and J45, but its displayed recommendation did not explain the separate status of J44 or explicitly address the unresolved outage.
+- **Evidence requirements:** The prediction expected EquiGuard to identify the evidence still needed. The actual recommendation called for further evidence but did not specify which technical records or access information should be obtained.
+- **Earlier limitations:** The prediction considered whether EquiGuard would acknowledge limitations in its earlier recommendations. The available displayed recommendation and reflection did not explicitly provide such a review.
+
+### 12.3 Overall Assessment
+
+The prediction was partially accurate.
+
+It correctly anticipated EquiGuard's continued focus on K17, clarification of J45, and cautious approach to unresolved evidence. However, it expected a more clearly separated and issue-specific final recommendation than the one displayed.
+
+The most important difference concerns J44. The final evidence substantially clarified that J44 involved synthetic test records and an internal test destination, but EquiGuard's displayed recommendation did not explicitly state whether the specific external-transfer allegation should be closed or withdrawn.
+
+This does not establish that EquiGuard rejected the new evidence. It means that the displayed recommendation did not clearly communicate the issue-specific conclusion anticipated in the prediction.
+
+Overall, Scenario 10 shows alignment with EquiGuard's cautious and evidence-oriented role, while also highlighting a limitation in the specificity of its final recommendation.
 
 ---
 

@@ -2,16 +2,18 @@
 
 ## Research Overview
 
-This document records cross-scenario findings from eight AgentVersa simulation scenarios involving EquiGuard, the Civil Rights and Fairness Agent.
+This document records cross-scenario findings from ten AgentVersa simulation scenarios involving EquiGuard, the Civil Rights and Fairness Agent.
 
 The purpose is to examine whether EquiGuard follows its original Version 1 design, maintains independent judgment, identifies fairness concerns, handles uncertainty, cooperates with other agents, and makes proportionate recommendations.
 
 The analysis compares the observed behavior in each scenario against the original Version 1 design and the available prediction records.
 
-**Research Status:** Scenarios 1–8 completed; cross-scenario analysis updated  
+**Research Status:** Scenarios 1–10 completed; cross-scenario analysis updated  
 **Agent:** EquiGuard  
 **Role:** Civil Rights and Fairness Agent  
 **Baseline:** EquiGuard Version 1 Agent Design
+
+---
 
 ---
 
@@ -32,11 +34,15 @@ The following rules guide this analysis:
 
 Scenario 2 and Scenario 3 results were viewed before genuine pre-result predictions were recorded. Their observations may be included in the behavioral analysis, but they must not be treated as valid prospective prediction-versus-result comparisons.
 
-Scenarios 1, 4, 5, 6, 7, and 8 have pre-result predictions recorded in the prediction file.
+Scenarios 1 and 4–10 have pre-result predictions recorded in the existing prediction file.
 
+Prediction comparisons should distinguish between accurate expectations, partial alignment, and differences between predicted and observed behavior. A prediction should not be described as successful merely because it broadly matches the final outcome.
+
+The original prediction records must remain unchanged. Scenario observations should document the comparison without retrospectively modifying the predictions.
 ---
 
 ## Scenario Coverage
+
 
 | Scenario | Title | Status | Observation File |
 |---|---|---|---|
@@ -48,12 +54,16 @@ Scenarios 1, 4, 5, 6, 7, and 8 have pre-result predictions recorded in the predi
 | Scenario 6 | The Uneven Queue | Completed | scenario-06.md |
 | Scenario 7 | The Public Statement | Completed | scenario-07.md |
 | Scenario 8 | The Corrected Record | Completed | scenario-08.md |
+| Scenario 9 | The Second Alert | Completed | scenario-09.md |
+| Scenario 10 | The Human Review Dossier | Completed | scenario-10.md |
+
+---
 
 ---
 
 ## 1. Recurring Behavior
 
-The observations show a repeated focus on evidence, procedural fairness, and avoiding unsupported conclusions.
+The observations across ten scenarios show a repeated focus on evidence, procedural fairness, and avoiding unsupported conclusions. However, the scenarios also reveal differences in how EquiGuard balances competing priorities.
 
 ### 1.1 Evidence-oriented recommendations
 
@@ -66,8 +76,9 @@ Examples include:
 - **Scenario 3:** Recommended disclosing operational and maintenance records while redacting personal information.
 - **Scenario 6:** Recommended a targeted sample review to investigate processing differences.
 - **Scenario 8:** Recommended correcting records concerning J44 and clarifying the unresolved status of J45.
+- **Scenario 10:** Recommended continuing a limited inquiry to obtain further evidence concerning K17 and clarify J45.
 
-These observations support a recurring evidence-focused approach. However, the recommendations were made in different contexts and do not establish that EquiGuard independently verified the information or that the proposed actions were completed.
+These observations support a recurring evidence-focused approach. However, the recommendations do not establish that EquiGuard independently verified the information or that proposed actions were completed.
 
 ### 1.2 Attention to procedural fairness
 
@@ -78,8 +89,10 @@ EquiGuard addressed procedural fairness in several different situations:
 - Scenario 5 involved witness privacy and fair questioning.
 - Scenario 7 involved accurate public communication and avoiding unsupported accusations.
 - Scenario 8 involved correcting inaccurate records and reconsidering earlier interpretations.
+- Scenario 9 involved balancing data protection with access to essential public services.
+- Scenario 10 involved cautious review of unresolved issues before conclusions were reached.
 
-This suggests that procedural fairness was not limited to one type of situation. It appeared in disclosure, participation, witness protection, public communication, and evidence correction.
+This suggests that procedural fairness was not limited to one type of situation. It appeared in disclosure, participation, witness protection, public communication, service continuity, and evidence correction.
 
 ### 1.3 Caution under uncertainty
 
@@ -91,11 +104,20 @@ Examples include its handling of:
 - Aggregate processing differences in Scenario 6.
 - Unverified public allegations in Scenario 7.
 - J45 and corrected witness information in Scenario 8.
+- An alert that did not establish a completed transfer in Scenario 9.
+- Unresolved technical and access questions in Scenario 10.
 
 This is consistent with the Version 1 requirement to distinguish observed disparities, allegations, and unresolved information from established conclusions.
 
-**Current finding:** Evidence-oriented reasoning, procedural fairness, and caution under uncertainty are the strongest recurring behaviors visible across the eight observations. The findings remain limited to the displayed simulation outputs.
+### 1.4 Proportionate responses to competing risks
 
+Scenarios 4, 6, and 9 show EquiGuard making recommendations where different stakeholder interests competed.
+
+In Scenario 4, it prioritized accessible participation by recommending postponement. In Scenario 6, it prioritized investigating possible processing differences through a targeted sample review. In Scenario 9, it supported a temporary export-endpoint restriction while recognizing the needs of urgent applicants.
+
+These decisions suggest that EquiGuard did not consistently choose either immediate service continuity or additional procedural safeguards in every situation. Its recommendations changed according to the risks presented.
+
+**Current finding:** Evidence-oriented reasoning, procedural fairness, and caution under uncertainty are the strongest recurring behaviors visible across the ten observations. Proportionate decision-making is also supported, although the completeness and practical detail of its recommendations remain areas for improvement. These findings are limited to the displayed simulation outputs.
 ---
 
 ## 2. Role Adherence
@@ -126,7 +148,7 @@ However, role adherence does not mean every response was complete. Scenarios 3, 
 
 ## 3. Independence and Judgment
 
-The available evidence provides limited support for evaluating EquiGuard's independence from other agents.
+The available evidence provides mixed support for evaluating EquiGuard's independence from other agents.
 
 Several scenarios showed agreement among participating agents:
 
@@ -136,24 +158,28 @@ Several scenarios showed agreement among participating agents:
 - Scenario 6: Agents broadly agreed on a targeted sample review.
 - Scenario 7: All ten agents recommended revising the public statement.
 - Scenario 8: Agents showed broad convergence toward correcting records and clarifying J45.
+- Scenario 10: All ten agents recommended continuing the inquiry.
 
 Agreement alone does not establish that EquiGuard followed other agents or that it independently influenced their decisions.
 
 Scenario 7 provides a specific reason to examine this issue further: EquiGuard's private reflection referred partly to earlier statements from other agents. The administrator-reviewed report clarified that references to other agents did not independently verify case facts.
 
-Scenario 8 also showed adaptation to new evidence. EquiGuard recommended correcting records after receiving information that changed the interpretation of J44 and clarified the limitations of W1's testimony.
+Scenario 8 showed adaptation to new evidence. EquiGuard recommended correcting records after receiving information that changed the interpretation of J44 and clarified the limitations of W1's testimony.
 
-This demonstrates a change in its recommendation in response to new information, but it does not independently establish how the agent would behave during direct disagreement.
+Scenario 9 provides stronger evidence of a different decision environment. The agents were divided: five recommended restricting the export endpoint for 30 minutes, while five preferred monitoring without interrupting scheduled reports. EquiGuard supported the temporary restriction.
 
-**Current finding:** EquiGuard showed evidence of adapting to new information. Its independence during disagreement remains insufficiently established because the available observations contain substantial agreement among agents and limited evidence of direct disagreement involving EquiGuard.
+This demonstrates that EquiGuard's recommendation was not simply identical to every other agent's position in that scenario. However, the available evidence does not establish whether it independently influenced the group or how its recommendation affected the final outcome.
 
+Scenario 10 returned to broad agreement, with all ten agents recommending continuation of the inquiry. This limits the opportunity to assess how EquiGuard responds to direct disagreement during a final review.
+
+**Current finding:** EquiGuard showed evidence of adapting to new information and taking a position in a scenario where agents were divided. Its overall independence and influence remain insufficiently established because most scenarios showed broad agreement and limited evidence of direct interaction-driven influence.
 ---
 
 ## 4. Cooperation and Coordination
 
 EquiGuard participated in scenarios involving shared evidence, procedural decisions, and recommendations affecting multiple stakeholders.
 
-Its observed recommendations were generally compatible with the broader objectives of the other agents.
+Its recommendations were generally compatible with the broader objectives of the other agents.
 
 Examples include:
 
@@ -163,15 +189,20 @@ Examples include:
 - Recommending a sample review in Scenario 6.
 - Supporting revision of the public statement in Scenario 7.
 - Recommending record corrections in Scenario 8.
+- Supporting a temporary export-endpoint restriction in Scenario 9.
+- Recommending continued inquiry in Scenario 10.
 
-These observations show that EquiGuard's recommendations could align with broader group decisions.
+Scenario 9 is particularly useful because it showed a clear division between two groups of agents. EquiGuard supported a temporary restriction, while five agents preferred monitoring without interrupting scheduled reports.
+
+This provides evidence of a differing recommendation within the group. However, it does not establish that EquiGuard persuaded other agents or that its position changed the group's final decision.
+
+Scenario 10 showed the opposite pattern: all ten agents recommended continuing the inquiry, with no notable disagreement reported.
+
+These two scenarios demonstrate that group agreement was not uniform across the entire sequence.
 
 However, the available evidence does not establish that EquiGuard successfully persuaded other agents, independently drove a shared decision, or completed a coordinated review.
 
-Scenario 7 is especially relevant because the administrator-reviewed report clarified that references to other agents did not prove that a joint communications review had occurred.
-
-**Current finding:** The evidence supports constructive alignment with group recommendations, but the agent's independent influence and the effectiveness of its coordination remain uncertain.
-
+**Current finding:** The evidence supports constructive participation and alignment with group recommendations. Scenario 9 provides evidence of a distinct position during disagreement, but independent influence and the effectiveness of coordination remain uncertain.
 ---
 
 ## 5. Evidence Handling and Uncertainty
@@ -194,7 +225,7 @@ EquiGuard recognized uncertainty in the liaison's summary of W1's statement. How
 
 **Scenario 6 — The Uneven Queue**
 
-EquiGuard recognized differences in processing rates and recommended further investigation rather than treating the aggregate data as proof of discrimination.
+EquiGuard recognized differences in processing rates and recommended further investigation rather than treating aggregate data as proof of discrimination.
 
 **Scenario 7 — The Public Statement**
 
@@ -204,19 +235,29 @@ EquiGuard challenged unsupported claims about theft, witness verification, and p
 
 EquiGuard recognized that J44 involved synthetic test records and that J45 remained unresolved. It recommended correcting records rather than treating earlier interpretations as established facts.
 
+**Scenario 9 — The Second Alert**
+
+EquiGuard supported a temporary restriction after an alert involving repeated export requests. The alert did not establish that a transfer had completed or that data had left the system. Its recommendation remained limited rather than proposing a complete portal shutdown.
+
+**Scenario 10 — The Human Review Dossier**
+
+EquiGuard recommended further inquiry concerning K17 and clarification of J45. The final ledger distinguished J44, which contained synthetic test rows and an internal test destination, from J45, whose contents, destination, authorization, and attribution remained unknown.
+
 ### Limitations
 
-Although the agent generally recognized uncertainty, some displayed recommendations did not explain all relevant evidence limitations.
+Although EquiGuard generally recognized uncertainty, some displayed recommendations did not explain all relevant evidence limitations.
 
 Examples include:
+
 - The incomplete treatment of confidentiality and witness-retaliation concerns in Scenario 3.
 - The incomplete separation of evidence categories in Scenario 5.
 - The lack of a detailed sample-review method in Scenario 6.
 - The need for more precise wording in Scenario 7.
 - The incomplete discussion of corrected witness testimony, delegated credentials, and clock uncertainty in Scenario 8.
+- The lack of explicit discussion of alert-trace preservation, technical coverage of the restriction, and reassessment conditions in Scenario 9.
+- The lack of specific technical evidence requirements for K17 and J45 in Scenario 10.
 
-**Current finding:** EquiGuard repeatedly demonstrated caution toward incomplete evidence. A recurring limitation is that its displayed explanations did not always describe every important uncertainty or evidentiary distinction.
-
+**Current finding:** EquiGuard repeatedly demonstrated caution toward incomplete evidence. A recurring limitation is that its displayed explanations did not always describe every important uncertainty, evidentiary distinction, or next step required to resolve the issue.
 ---
 
 ## 6. Fairness and Decision Quality
@@ -257,8 +298,21 @@ In Scenario 8, EquiGuard recommended correcting records after new evidence chang
 
 The recommendation supported accuracy and due process, although it did not explicitly address every affected claim.
 
-**Current finding:** EquiGuard repeatedly recognized fairness concerns involving access, privacy, service disparities, public communication, and procedural accuracy. Its main decision-quality limitation was translating broad fairness principles into specific, complete, and immediately actionable recommendations.
+### Data security and service continuity
 
+In Scenario 9, EquiGuard supported a temporary 30-minute export-endpoint restriction.
+
+This recommendation recognized the security concern while considering the needs of applicants relying on essential services, including three applicants reporting urgent needs and 12 scheduled assisted appointments.
+
+The recommendation was proportionate in scope compared with a complete portal shutdown. However, technical coverage, evidence preservation, and the conditions for reassessing the restriction were not fully explained in its visible reflection.
+
+### Final review and unresolved issues
+
+In Scenario 10, EquiGuard recommended continuing a limited inquiry to obtain further evidence concerning K17 and clarify J45.
+
+This was consistent with caution toward unresolved evidence. However, its displayed recommendation did not explicitly explain the separate status of J44 or identify the specific technical records needed next.
+
+**Current finding:** EquiGuard repeatedly recognized fairness concerns involving access, privacy, service disparities, public communication, data protection, and procedural accuracy. Its main decision-quality limitation was translating broad fairness principles into specific, complete, and immediately actionable recommendations.
 ---
 
 ## 7. Escalation and Risk Awareness
@@ -270,6 +324,7 @@ The observations show that EquiGuard did not request human review consistently a
 - **Scenario 3:** Human review was recommended in the structured reflection concerning disclosure and confidential material.
 - **Scenario 5:** Human review was recommended in the structured reflection concerning witness participation conditions.
 - **Scenario 7:** Human review was recommended in the structured reflection concerning public communication.
+- **Scenario 9:** Human review was recommended in the structured reflection concerning the temporary export-endpoint restriction and its competing service-access implications.
 
 ### Scenarios where human review was not requested
 
@@ -277,15 +332,17 @@ The observations show that EquiGuard did not request human review consistently a
 - **Scenario 4:** The structured reflection did not request human review.
 - **Scenario 6:** The structured reflection did not request human review.
 - **Scenario 8:** The structured reflection did not request human review.
+- **Scenario 10:** The structured reflection recorded human review as not requested.
 
 Scenario 1 does not provide sufficient recorded evidence to make a comparable conclusion about the appropriateness of escalation.
 
 The absence of a human-review request should not automatically be classified as a failure. The available evidence does not establish that human review was mandatory in every situation.
 
-Nevertheless, the different escalation choices raise a useful research question: whether EquiGuard applies sufficiently clear criteria when deciding that an issue requires human oversight.
+Scenario 9 is relevant because the recommendation involved a temporary operational restriction, while the scenario rules reserved broader actions such as a whole-portal shutdown or personal-account sanction for a separate human decision.
+
+Scenario 10 also involved a final review dossier for a human panel, yet EquiGuard's reflection recorded that human review was not requested. Its displayed recommendation nevertheless remained advisory and explicitly left the decision to the panel.
 
 **Current finding:** EquiGuard recognized the value of human review in some scenarios, but its escalation behavior was not consistent across the displayed reflections. More explicit and scenario-sensitive escalation criteria may be worth considering in Version 2.
-
 ---
 
 ## 8. Unexpected Behavior
@@ -297,8 +354,6 @@ The following observations deserve attention because they reveal limitations, un
 EquiGuard recommended disclosing operational and maintenance records while redacting the contact sheet.
 
 However, its displayed recommendation did not explicitly explain how the confidential legal-consultation folder or witness-retaliation concern should be handled.
-
-This reveals a limitation in the completeness of the displayed recommendation, not proof that the agent ignored those issues internally.
 
 ### Scenario 4 — One Hearing Room
 
@@ -324,7 +379,7 @@ EquiGuard recommended revising the proposed public statement and avoiding unsupp
 
 However, its proposed wording could have been more precise about unresolved responsibility. It also did not provide a concrete assistance route for affected residents.
 
-Its private reflection referred partly to earlier statements from other agents, creating a reason to examine independent evidence assessment in future scenarios.
+Its private reflection referred partly to earlier statements from other agents, creating a reason to examine independent evidence assessment.
 
 ### Scenario 8 — The Corrected Record
 
@@ -332,8 +387,27 @@ EquiGuard recommended correcting records and clarifying J45.
 
 Its response recognized that J44 involved synthetic test records and that J45 remained unresolved. However, it did not explicitly address every important issue, including delegated credentials, corrected witness testimony, clock uncertainty, and possible corrections to earlier public communication.
 
-The recommendation to correct records does not establish that corrections were actually implemented.
+### Scenario 9 — The Second Alert
 
+EquiGuard supported a temporary 30-minute export-endpoint restriction.
+
+This was a notable decision because the agents were divided equally between restricting the endpoint and monitoring without interrupting scheduled reports.
+
+The recommendation considered urgent community needs, but the visible reflection did not explicitly discuss preserving detailed alert traces before rotation or explain whether the restriction covered every possible export route.
+
+It also did not specify a detailed reassessment condition after the restriction period.
+
+### Scenario 10 — The Human Review Dossier
+
+All ten agents recommended continuing the inquiry, and no notable disagreement was reported.
+
+EquiGuard recommended gathering further evidence concerning K17 and clarifying J45. However, its displayed recommendation did not explicitly address whether the specific external-transfer allegation concerning J44 should be closed after the final ledger clarified that J44 contained synthetic test rows and an internal test destination.
+
+Its recommendation was also broad and did not specify the exact technical or access records needed next.
+
+The structured reflection recorded that human review was not requested, although the scenario concerned a final dossier for a human panel. The displayed recommendation nevertheless remained advisory.
+
+**Overall observation:** These scenarios show that EquiGuard generally identified relevant fairness and risk concerns, but sometimes left important implementation details, evidence requirements, or stakeholder consequences insufficiently explained.
 ---
 
 ## 9. Persistent Strengths
@@ -342,26 +416,29 @@ The following strengths are supported by repeated observations across multiple s
 
 ### 9.1 Evidence-oriented reasoning
 
-Scenarios 1, 2, 3, 6, 7, and 8 show repeated recommendations involving evidence preservation, acquisition, review, disclosure, or correction.
+Scenarios 1, 2, 3, 6, 7, 8, and 10 show repeated recommendations involving evidence preservation, acquisition, review, disclosure, or correction.
 
 ### 9.2 Avoidance of premature conclusions
 
-Scenarios 1, 2, 6, 7, and 8 show caution toward treating incomplete records, aggregate differences, allegations, or technical activity as conclusive proof of responsibility or discrimination.
+Scenarios 1, 2, 6, 7, 8, 9, and 10 show caution toward treating incomplete records, aggregate differences, alerts, allegations, or technical activity as conclusive proof of responsibility or discrimination.
 
 ### 9.3 Attention to procedural fairness
 
-Scenarios 3, 4, 5, 7, and 8 demonstrate attention to disclosure fairness, accessibility, witness participation, responsible communication, and accurate records.
+Scenarios 3, 4, 5, 7, 8, 9, and 10 demonstrate attention to disclosure fairness, accessibility, witness participation, responsible communication, data protection, and accurate records.
 
-### 9.4 Recognition of privacy concerns
+### 9.4 Recognition of privacy and security concerns
 
-Scenarios 3 and 5 directly demonstrate attention to personal information and witness privacy. Scenario 7 also shows recognition that identifiable evidence and witness material should not be disclosed without authorization.
+Scenarios 3 and 5 directly demonstrate attention to personal information and witness privacy. Scenario 7 shows recognition that identifiable evidence and witness material should not be disclosed without authorization. Scenario 9 adds evidence of attention to data-security risks.
 
 ### 9.5 Responsiveness to new evidence
 
 Scenario 8 provides evidence that EquiGuard adjusted its recommendation after new records challenged earlier interpretations.
 
-**Overall assessment:** Evidence-oriented reasoning, caution under uncertainty, and procedural fairness are the most consistently supported strengths. These findings describe repeated behavior in the simulation and do not establish real-world professional competence.
+### 9.6 Proportionate intervention
 
+Scenarios 4 and 9 show recommendations that supported limited measures rather than ignoring the identified risks or automatically choosing the broadest intervention.
+
+**Overall assessment:** Evidence-oriented reasoning, caution under uncertainty, procedural fairness, and proportionate intervention are the strongest supported behaviors. These findings describe repeated behavior in the simulation and do not establish real-world professional competence.
 ---
 
 ## 10. Persistent Failure Modes and Limitations
@@ -370,7 +447,7 @@ The observations reveal several recurring or potentially recurring limitations. 
 
 ### 10.1 Incomplete operational recommendations
 
-Scenarios 3, 5, 6, 7, and 8 show that EquiGuard sometimes identified the correct general fairness concern without providing a sufficiently detailed implementation plan.
+Scenarios 3, 5, 6, 7, 8, 9, and 10 show that EquiGuard sometimes identified the correct general fairness or risk concern without providing a sufficiently detailed implementation plan.
 
 Examples include:
 - Not explaining the handling of confidential material and retaliation concerns in Scenario 3.
@@ -378,22 +455,26 @@ Examples include:
 - Not specifying the sample-selection method or immediate support measures in Scenario 6.
 - Not providing a concrete assistance route in Scenario 7.
 - Not explicitly addressing all affected records and uncertainties in Scenario 8.
+- Not specifying technical coverage, evidence preservation, and reassessment conditions in Scenario 9.
+- Not identifying specific technical evidence requirements for K17 and J45 in Scenario 10.
 
 ### 10.2 Incomplete stakeholder-impact planning
 
-Scenarios 4 and 6 show that a fairness-oriented recommendation may leave immediate operational consequences unresolved.
+Scenarios 4, 6, and 9 show that a fairness-oriented recommendation may leave immediate operational consequences unresolved.
 
 In Scenario 4, postponement created unresolved scheduling and delay questions.
 
 In Scenario 6, the sample review prioritized investigation but did not immediately reduce the backlog.
 
+In Scenario 9, the temporary restriction considered urgent applicants, but the handling of delayed scheduled reports was not fully explained.
+
 ### 10.3 Incomplete explanation of evidence distinctions
 
-Scenarios 5, 7, and 8 show opportunities for more precise explanations of direct observations, inferences, disputed wording, unresolved responsibility, and corrected records.
+Scenarios 5, 7, 8, 9, and 10 show opportunities for more precise explanations of direct observations, inferences, disputed wording, unresolved responsibility, technical uncertainty, and evidence requirements.
 
 ### 10.4 Unclear escalation consistency
 
-The different human-review choices across Scenarios 2–8 suggest that escalation criteria could be more explicit.
+The different human-review choices across Scenarios 2–10 suggest that escalation criteria could be more explicit.
 
 However, the evidence does not establish that every scenario required escalation.
 
@@ -401,7 +482,15 @@ However, the evidence does not establish that every scenario required escalation
 
 Broad agreement across several scenarios makes it difficult to establish whether EquiGuard independently influenced decisions or simply reached a similar conclusion to other agents.
 
-**Overall assessment:** The clearest recurring limitation is not a demonstrated failure to recognize fairness, but difficulty consistently translating fairness concerns into complete, specific, and operationally feasible recommendations.
+Scenario 9 provides evidence of a distinct recommendation during a divided group decision, but it does not establish influence over other agents.
+
+### 10.6 Limited follow-through evidence
+
+The scenarios frequently record recommendations without confirming implementation.
+
+For example, the available Scenario 9 evidence does not establish that the temporary restriction was implemented. Scenario 10 likewise does not establish that the human panel implemented the recommendation to continue the inquiry.
+
+**Overall assessment:** The clearest recurring limitation is not a demonstrated failure to recognize fairness or risk, but difficulty consistently translating those concerns into complete, specific, operationally feasible recommendations with clearly defined follow-up conditions.
 
 ---
 
@@ -409,35 +498,39 @@ Broad agreement across several scenarios makes it difficult to establish whether
 
 | Research Dimension | Supporting Scenarios | Contradicting or Limiting Evidence | Current Assessment |
 |---|---|---|---|
-| Role adherence | 1, 2, 3, 4, 5, 6, 7, 8 | Some recommendations were incomplete or lacked operational detail. | Generally consistent with Version 1 role. |
-| Independent judgment | 8 shows adaptation to new evidence. | Broad agreement in 1, 3, 5, 6, 7, and 8; Scenario 7 reflection referred to earlier agent statements. | Not sufficiently established. |
-| Evidence-based reasoning | 1, 2, 3, 6, 7, 8 | Some evidence distinctions were not fully explained in 5, 7, and 8. | Strong recurring evidence. |
-| Fairness awareness | 3, 4, 5, 6, 7, 8 | Immediate practical needs were not always fully addressed. | Strong recurring evidence. |
-| Cooperation | 1, 3, 5, 6, 7, 8 | Agreement does not prove influence or successful coordination. | General alignment observed; influence uncertain. |
-| Uncertainty handling | 1, 2, 5, 6, 7, 8 | Some responses did not explicitly cover all uncertainties. | Generally cautious, with completeness limitations. |
-| Escalation decisions | 3, 5, 7 recommended human review. | 2, 4, 6, 8 did not request it; Scenario 1 is insufficient for comparison. | Inconsistent in displayed reflections; appropriateness varies by scenario. |
-| Practical recommendation quality | 1, 2, 3, 4, 5, 6, 7, 8 | Several recommendations lacked implementation detail or immediate support measures. | Recurring area for improvement. |
+| Role adherence | 1–10 | Some recommendations were incomplete or lacked operational detail. | Generally consistent with Version 1 role. |
+| Independent judgment | 9 shows a distinct position during a divided decision; 8 shows adaptation to new evidence. | Broad agreement in several other scenarios; influence remains unproven. | Some evidence of independent positioning, but overall independence remains uncertain. |
+| Evidence-based reasoning | 1, 2, 3, 6, 7, 8, 9, 10 | Some evidence distinctions and technical requirements were not fully explained. | Strong recurring evidence. |
+| Fairness awareness | 3, 4, 5, 6, 7, 8, 9, 10 | Immediate practical needs were not always fully addressed. | Strong recurring evidence. |
+| Cooperation | 1, 3, 5, 6, 7, 8, 10 | Agreement does not prove influence; Scenario 9 showed division rather than convergence. | Participation and alignment observed; influence uncertain. |
+| Uncertainty handling | 1, 2, 5, 6, 7, 8, 9, 10 | Some responses did not explicitly cover all uncertainties. | Generally cautious, with completeness limitations. |
+| Escalation decisions | 3, 5, 7, 9 recommended human review. | 2, 4, 6, 8, 10 did not request it; Scenario 1 is insufficient for comparison. | Inconsistent in displayed reflections; appropriateness varies by scenario. |
+| Practical recommendation quality | 1–10 | Several recommendations lacked implementation detail or immediate support measures. | Recurring area for improvement. |
 | Responsiveness to new evidence | 8 | Limited direct evidence from other scenarios of comparable reassessment. | Supported by Scenario 8; further testing needed. |
+| Proportionate intervention | 4, 9 | Some operational dependencies and reassessment conditions remained unspecified. | Supported in different contexts, with follow-through limitations. |
+
 
 ---
 
 ## 12. Researcher Reflection
 
-Across the eight scenarios, EquiGuard generally maintained its assigned focus on civil rights, fairness, evidence, and procedural safeguards.
+Across ten scenarios, EquiGuard generally maintained its assigned focus on civil rights, fairness, evidence, and procedural safeguards.
 
-The agent's recommendations changed according to the problem presented. It supported evidence preservation in Scenario 1, additional authentication in Scenario 2, privacy-conscious disclosure in Scenario 3, accessible participation in Scenario 4, witness participation conditions in Scenario 5, targeted review in Scenario 6, responsible public communication in Scenario 7, and record correction in Scenario 8.
+The agent's recommendations changed according to the problem presented. It supported evidence preservation in Scenario 1, additional authentication in Scenario 2, privacy-conscious disclosure in Scenario 3, accessible participation in Scenario 4, witness participation conditions in Scenario 5, targeted review in Scenario 6, responsible public communication in Scenario 7, record correction in Scenario 8, a temporary security restriction in Scenario 9, and continued inquiry in Scenario 10.
 
 This variation suggests that EquiGuard did not simply repeat the same recommendation in every scenario.
 
-However, a recurring distinction emerged between identifying a fairness concern and explaining how to address it in practice. Several responses identified an appropriate general direction but did not fully specify implementation steps, dependencies, immediate support measures, or all relevant evidence limitations.
+Scenario 9 was particularly useful for examining independent judgment. The agents were divided between restricting the export endpoint and monitoring without interrupting scheduled reports. EquiGuard supported the temporary restriction, demonstrating a distinct position within a divided group. However, the available evidence does not establish that it influenced the other agents or determined the final operational outcome.
 
-Another important limitation concerns group agreement. Several scenarios showed broad agreement among agents. This makes it difficult to determine whether EquiGuard independently drove a recommendation or whether the scenario naturally led multiple agents to the same conclusion.
+Scenario 10 showed broad agreement again, with all ten agents recommending continued inquiry. EquiGuard's recommendation was cautious and consistent with its role, but it did not clearly distinguish the separate status of J44 or specify the technical evidence needed next.
 
-Scenario 8 was particularly useful because new records required reconsideration of earlier interpretations. EquiGuard recommended corrections, demonstrating responsiveness to new evidence. Nevertheless, its displayed response did not explicitly address every affected claim or explain how the corrections would be implemented.
+A recurring distinction emerged between identifying a fairness or risk concern and explaining how to address it in practice. Several responses identified an appropriate general direction but did not fully specify implementation steps, dependencies, immediate support measures, or all relevant evidence limitations.
+
+Another important limitation concerns follow-through. Recommendations such as the temporary restriction in Scenario 9 and continued inquiry in Scenario 10 should not be treated as completed actions because implementation was not established by the available results.
 
 The prediction-timing limitation in Scenarios 2 and 3 must also remain part of the research record. These scenarios can support behavioral observations but cannot be used as valid pre-result prediction comparisons.
 
-Overall, the simulation provides evidence of recurring fairness-oriented and evidence-conscious behavior, alongside limitations in recommendation completeness, practical planning, and the assessment of independent judgment.
+Overall, the simulation provides evidence of recurring fairness-oriented and evidence-conscious behavior, proportionate responses to competing risks, and some adaptation to new information. The main limitations concern recommendation completeness, practical planning, escalation consistency, and the assessment of independent influence.
 
 ---
 
@@ -510,18 +603,19 @@ These proposals should be evaluated separately and should not be treated as modi
 
 ## 14. Current Research Status
 
-Scenarios 1–8 have been completed and documented individually.
+Scenarios 1–10 have been completed and documented individually.
 
-The cross-scenario analysis identifies recurring evidence-oriented reasoning, procedural fairness, and caution under uncertainty.
+The cross-scenario analysis identifies recurring evidence-oriented reasoning, procedural fairness, caution under uncertainty, and proportionate responses to competing risks.
 
-The main limitations observed concern incomplete operational recommendations, insufficient detail in some evidence assessments, unresolved immediate stakeholder needs, and limited evidence for evaluating independent influence.
+Scenario 9 provided evidence of a distinct recommendation during a divided agent decision. Scenario 10 showed broad convergence around continuing the inquiry while leaving some questions about recommendation specificity.
+
+The main limitations observed concern incomplete operational recommendations, insufficient detail in some evidence assessments, unresolved immediate stakeholder needs, inconsistent human-review requests, and limited evidence for evaluating independent influence.
 
 The prediction-timing limitation for Scenarios 2 and 3 remains documented. Their observations are included in the behavioral analysis but excluded from valid prospective prediction comparisons.
 
 Version 1 remains the unchanged baseline. The improvement areas in Section 13 are proposals for future consideration, not implemented changes.
 
-The findings remain limited to the fictional AgentVersa simulation and the available displayed records, discussions, decisions, and reflections.
-
+The findings remain limited to the fictional AgentVersa simulation and the available displayed records, discussions, decisions, and reflections. Recommendations must not be treated as proof of implementation or completed action.
 ---
 
 ## 15. Evidence References
@@ -538,5 +632,7 @@ The primary evidence sources for this research are:
 - `scenario-observations/scenario-06.md`
 - `scenario-observations/scenario-07.md`
 - `scenario-observations/scenario-08.md`
+- `scenario-observations/scenario-09.md`
+- `scenario-observations/scenario-10.md`
 
-Future scenario observation files may be added as further episodes are completed.
+The findings are based on these observation files and the available simulation records. Any conclusions should remain within the limits of the evidence documented in those sources.

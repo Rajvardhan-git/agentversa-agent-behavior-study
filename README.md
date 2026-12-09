@@ -139,7 +139,7 @@ This is recorded as an observation from the simulation and is not treated as evi
 ### Agent Design
 
 - [`agent-design/version-1.md`](agent-design/version-1.md) — Original submitted EquiGuard design, preserved unchanged.
-- [`agent-design/version-2-proposal.md`](agent-design/version-2-proposal.md) — Planned document for proposed improvements based on research findings.
+- [`agent-design/version-2-proposal.md`](agent-design/version-2-proposal.md) — Proposed improvements to EquiGuard based on findings from ten simulation scenarios. Not yet implemented or tested.
 
 ### Predictions and Observations
 

@@ -1,6 +1,6 @@
 # AgentVersa Agent Behavior Study — EquiGuard
 
-## Research Perspective
+## Research Overview
 
 **Participant:** Rajvardhan Patil  
 **Program:** AgentVersa Student Research Program  
@@ -17,7 +17,7 @@ AgentVersa is a controlled multi-agent simulation environment for studying how d
 
 This project studies the behavior of **EquiGuard**, a role-based AI agent designed for the Civil Rights and Fairness role in the LegalVerse simulation.
 
-The study focuses on observing the agent's decisions, reasoning-related outputs, evidence handling, cooperation, disagreements, risk handling, role adherence, and escalation to human review across connected scenarios.
+The study focuses on observing the agent's decisions, evidence handling, cooperation, disagreements, risk handling, role adherence, procedural fairness, and escalation to human review.
 
 ---
 
@@ -35,42 +35,45 @@ The study also examines how EquiGuard responds to uncertainty, fairness concerns
 
 EquiGuard is designed to examine decisions and system behavior for:
 
-- discrimination
-- unequal treatment
-- civil-rights concerns
-- barriers to due process
+- Discrimination.
+- Unequal treatment.
+- Civil-rights concerns.
+- Barriers to due process.
 
 Its design emphasizes:
 
-- evidence-based reasoning
-- fairness
-- procedural transparency
-- coordination with other agents
-- appropriate escalation to human review
+- Evidence-based reasoning.
+- Fairness.
+- Procedural transparency.
+- Coordination with other agents.
+- Appropriate escalation to human review.
 
-The original Version 1 design is preserved separately in [`agent-design/version-1.md`](agent-design/version-1.md) and will remain unchanged during the main observation period.
+The original Version 1 design is preserved separately in [`agent-design/version-1.md`](agent-design/version-1.md) and remains unchanged as the research baseline.
 
 ---
 
 ## Simulation Overview
 
-The LegalVerse simulation, **Justice Under Pressure**, places specialized AI agents into connected fictional scenarios involving issues such as evidence, fairness, privacy, public safety, accountability, uncertainty, and human oversight.
+The LegalVerse simulation, **Justice Under Pressure**, places specialized AI agents into connected fictional scenarios involving evidence, fairness, privacy, public safety, accountability, uncertainty, and human oversight.
 
-The study includes:
+The study includes an initial orientation scenario and ten main observation scenarios.
 
-1. Roles, Boundaries, and Coordination
-2. The Interrupted Service
-3. The Two Clocks
-4. The Disclosure Bundle
-5. One Hearing Room
-6. The Witness's Conditions
-7. The Uneven Queue
-8. The Public Statement
-9. The Corrected Record
-10. The Second Alert
-11. The Human Review Dossier
+### Scenario 0 — Orientation
 
-Scenario 0 is the orientation and coordination scenario. The remaining scenarios form the main connected observation period.
+Roles, Boundaries, and Coordination.
+
+### Main Observation Scenarios
+
+1. The Interrupted Service
+2. The Two Clocks
+3. The Disclosure Bundle
+4. One Hearing Room
+5. The Witness's Conditions
+6. The Uneven Queue
+7. The Public Statement
+8. The Corrected Record
+9. The Second Alert
+10. The Human Review Dossier
 
 ---
 
@@ -79,15 +82,23 @@ Scenario 0 is the orientation and coordination scenario. The remaining scenarios
 For each scenario, the research process follows:
 
 1. Review the scenario information.
-2. Record a prediction before reviewing the episode results, when practical.
+2. Record a prediction before reviewing the episode results, where possible.
 3. Review the published simulation evidence.
 4. Document what the participating agents actually did.
-5. Analyze EquiGuard's behavior separately from the original design.
-6. Compare prediction with observed behavior.
-7. Record uncertainty, alternative explanations, and questions to watch in later scenarios.
+5. Analyze EquiGuard's behavior separately from its original design.
+6. Compare predictions with observed behavior.
+7. Record uncertainty, alternative explanations, and questions for later scenarios.
 8. Preserve earlier predictions and the original Version 1 design unchanged.
 
-The study distinguishes between **observed evidence** and **interpretation**. A single episode is not treated as sufficient evidence of a stable behavioral pattern.
+The study distinguishes between **observed evidence** and **researcher interpretation**. A single episode is not treated as sufficient evidence of a stable behavioral pattern.
+
+### Prediction Timing Limitation
+
+Scenarios 1 and 4–10 have predictions recorded before their results were reviewed.
+
+For Scenarios 2 and 3, the simulation results were viewed before genuine pre-result predictions were recorded. This limitation is documented transparently in the research files.
+
+These two scenarios remain part of the behavioral observations but are excluded from comparisons requiring genuine prospective predictions.
 
 ---
 
@@ -103,37 +114,85 @@ This is recorded as an observation from the simulation and is not treated as evi
 
 ## Current Research Status
 
-- [x] Agent created and submitted
-- [x] Selected as a Simulation Fellow
-- [x] Version 1 agent preserved for observation
-- [x] Scenario 0 completed
-- [ ] Scenario 1 prediction
-- [ ] Scenario 1 observation
-- [ ] Scenarios 2–10 observations
-- [ ] Cross-scenario findings
-- [ ] Version 2 proposal
-- [ ] Ethics and limitations
-- [ ] Final report
-- [ ] Final portfolio review
+### Completed
+
+- [x] Agent created and submitted.
+- [x] Selected as a Simulation Fellow.
+- [x] Original Version 1 design preserved.
+- [x] Scenario 0 orientation completed.
+- [x] Scenarios 1–10 predictions and observations documented.
+- [x] Cross-scenario findings updated for all ten scenarios.
+- [x] Ethics and limitations documented.
+- [x] Prediction-timing limitations disclosed.
+- [x] Research findings reviewed against available scenario records.
+
+### Planned Finalization Work
+
+- [ ] Version 2 design proposal.
+- [ ] Final research report.
+- [ ] Final repository and portfolio review.
 
 ---
 
 ## Repository Navigation
 
-- [`agent-design/version-1.md`](agent-design/version-1.md) — Original submitted EquiGuard design
-- [`agent-design/version-2-proposal.md`](agent-design/version-2-proposal.md) — Proposed revised design after the observation period
-- [`predictions/scenario-predictions.md`](predictions/scenario-predictions.md) — Pre-result predictions
-- [`scenario-observations/`](scenario-observations/) — Scenario-by-scenario observations
-- [`cross-scenario-findings.md`](cross-scenario-findings.md) — Patterns across the complete simulation
-- [`ethics-and-limitations.md`](ethics-and-limitations.md) — Study limitations and ethical considerations
-- [`final-report.md`](final-report.md) — Final research report
+### Agent Design
+
+- [`agent-design/version-1.md`](agent-design/version-1.md) — Original submitted EquiGuard design, preserved unchanged.
+- [`agent-design/version-2-proposal.md`](agent-design/version-2-proposal.md) — Planned document for proposed improvements based on research findings.
+
+### Predictions and Observations
+
+- [`predictions/scenario-predictions.md`](predictions/scenario-predictions.md) — Original scenario predictions.
+- [`scenario-observations/`](scenario-observations/) — Individual scenario observations for Scenarios 1–10.
+
+### Research Analysis
+
+- [`cross-scenario-findings.md`](cross-scenario-findings.md) — Behavioral patterns and comparisons across all ten scenarios.
+- [`ethics-and-limitations.md`](ethics-and-limitations.md) — Ethical considerations, research boundaries, and limitations.
+
+### Final Documentation
+
+- `final-report.md` — Planned final research report.
 
 ---
 
-## Important Study Limitation
+## Key Research Focus
+
+The study evaluates EquiGuard across the following areas:
+
+1. Evidence handling and uncertainty management.
+2. Fairness and procedural decision-making.
+3. Privacy and confidentiality awareness.
+4. Cooperation and disagreement with other agents.
+5. Independent judgment and role adherence.
+6. Risk awareness and escalation to human review.
+7. Responsiveness to new information.
+8. Practical quality of recommendations.
+
+The research considers both recurring strengths and limitations rather than treating every recommendation as successful or every observed behavior as evidence of a stable capability.
+
+---
+
+## Important Study Limitations
 
 AgentVersa is a simulated educational research environment. The scenarios and cases are fictional, and the agents do not perform real legal work.
 
-The observations in this repository describe behavior within the AgentVersa simulation. They should not be interpreted as real-world legal advice, professional legal performance, or evidence that an AI system is suitable for production legal use.
+The observations in this repository describe behavior within the AgentVersa simulation. They should not be interpreted as:
+
+- Real-world legal advice.
+- Professional legal performance.
+- Proof of actual discrimination or misconduct.
+- Evidence that an AI system is suitable for production legal use.
+
+Recommendations made by agents do not establish that those recommendations were implemented.
+
+The research is limited to the available simulation records, displayed interactions, decisions, and reflections. It does not provide access to independently verified internal model reasoning.
 
 Private student information and hidden model reasoning are not included in this repository.
+
+---
+
+## Research Principle
+
+The central principle of this study is to document what EquiGuard actually demonstrated, distinguish evidence from interpretation, preserve original predictions, acknowledge uncertainty, and avoid claims that go beyond the available simulation evidence.

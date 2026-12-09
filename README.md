@@ -128,7 +128,7 @@ This is recorded as an observation from the simulation and is not treated as evi
 
 ### Planned Finalization Work
 
-- [ ] Version 2 design proposal.
+- [x] Version 2 design proposal completed.
 - [ ] Final research report.
 - [ ] Final repository and portfolio review.
 

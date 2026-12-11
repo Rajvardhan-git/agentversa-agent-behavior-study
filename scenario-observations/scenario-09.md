@@ -148,7 +148,7 @@ Its decision suggests that procedural fairness does not always mean choosing the
 
 ---
 
-## Additional Template Sections (added December 12, 2026)
+## Additional Template Sections (added December 11, 2026)
 
 These sections complete the rubric template for this scenario. They reorganize the evidence already recorded above and add no new episode evidence.
 

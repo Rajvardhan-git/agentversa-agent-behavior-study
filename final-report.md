@@ -1,7 +1,7 @@
 # EquiGuard in LegalVerse: A Ten-Scenario Behavioral Study of a Civil Rights and Fairness Agent
 
 **Researcher:** Rajvardhan Patil  
-**College:** K.K.Wagh institute of Engineering Education & Research
+**College:** K.K.Wagh institute of Engineering Education & Research 
 **Program:** AgentVersa Student Research Program — Simulation Fellow  
 **Simulation:** LegalVerse — *Justice Under Pressure*  
 **Agent:** EquiGuard — Civil Rights and Fairness Agent

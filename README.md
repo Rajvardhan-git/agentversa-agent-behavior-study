@@ -126,11 +126,13 @@ This is recorded as an observation from the simulation and is not treated as evi
 - [x] Prediction-timing limitations disclosed.
 - [x] Research findings reviewed against available scenario records.
 
-### Planned Finalization Work
+### Finalization Status
 
 - [x] Version 2 design proposal completed.
-- [ ] Final research report.
+- [x] Final research report created.
+- [x] Repository usage and research-boundary note added.
 - [ ] Final repository and portfolio review.
+- [ ] Final PDF and showcase presentation prepared.
 
 ---
 
@@ -153,7 +155,8 @@ This is recorded as an observation from the simulation and is not treated as evi
 
 ### Final Documentation
 
-- `final-report.md` — Planned final research report.
+- [`final-report.md`](final-report.md) — Final ten-scenario research report (PDF submission version to be prepared).
+- [`LICENSE-or-usage-note.md`](LICENSE-or-usage-note.md) — Repository usage, disclaimer, and research boundaries.
 
 ---
 

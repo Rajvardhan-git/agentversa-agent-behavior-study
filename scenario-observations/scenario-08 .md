@@ -109,7 +109,7 @@ This illustrates an important distinction: recognizing that a record needs corre
 
 ---
 
-## Additional Template Sections (added December 12, 2026)
+## Additional Template Sections (added December 11, 2026)
 
 These sections complete the rubric template for this scenario. They reorganize the evidence already recorded above and add no new episode evidence.
 
